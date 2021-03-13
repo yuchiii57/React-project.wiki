@@ -1,6 +1,4 @@
-Welcome to the React-project wiki!
-
-以React 框架的公司內部網站
+2019協助以React 框架的公司內部網站
 
 以employee/attendance/privilege (員工基本資料/出席狀況/權限管理)為例
 
